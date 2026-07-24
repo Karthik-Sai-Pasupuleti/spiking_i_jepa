@@ -1,0 +1,11 @@
+{
+  "backbone": "sdt_v1_small",
+  "is_snn": true,
+  "firing_rate": 0.08441334725326811,
+  "dense_macs_per_img": 16704995328.0,
+  "ac_synops_per_img": 2501927975.9469237,
+  "mac_ops_per_img": 57802752.0,
+  "energy_mJ_per_img": 2.517627837552231,
+  "dense_mac_energy_mJ_per_img": 76.84297850879999,
+  "timesteps": 4
+}

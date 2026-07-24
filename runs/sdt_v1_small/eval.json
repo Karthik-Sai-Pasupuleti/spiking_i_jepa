@@ -1,0 +1,12 @@
+{
+  "backbone": "sdt_v1_small",
+  "which": "target_encoder",
+  "linear_top1": 0.725859872611465,
+  "knn_top1": 0.5398726114649681,
+  "knn_k": 20,
+  "feat_dim": 384,
+  "n_train": 9469,
+  "n_val": 3925,
+  "epochs_done": 500,
+  "final_pretrain_loss": 0.1820977543081556
+}

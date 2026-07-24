@@ -1,0 +1,14 @@
+[16:46:46] >>> PRETRAIN ann_vit_small (cap 2.0h)  -> /home/karthik/Desktop/PhD/spiking_ijepa/ijepa/runs/ann_vit_small/train.log
+[18:02:06] >>> EVAL ann_vit_small
+[18:02:15] >>> ENERGY ann_vit_small
+[18:02:19] <<< DONE ann_vit_small  elapsed 1.26h
+[18:02:19] >>> PRETRAIN sdt_v1_small (cap 4.5h)  -> /home/karthik/Desktop/PhD/spiking_ijepa/ijepa/runs/sdt_v1_small/train.log
+[22:18:59] >>> EVAL sdt_v1_small
+[22:19:34] >>> ENERGY sdt_v1_small
+[22:19:38] <<< DONE sdt_v1_small  elapsed 5.55h
+[22:19:38] >>> PRETRAIN sdt_v2_small (cap 4.5h)  -> /home/karthik/Desktop/PhD/spiking_ijepa/ijepa/runs/sdt_v2_small/train.log
+[02:35:07] >>> EVAL sdt_v2_small
+[02:35:50] >>> ENERGY sdt_v2_small
+[02:35:54] <<< DONE sdt_v2_small  elapsed 9.82h
+[02:35:54] >>> BUILDING REPORT
+[02:35:54] ALL DONE in 9.82h. Results: /home/karthik/Desktop/PhD/spiking_ijepa/ijepa/runs/study_results.json

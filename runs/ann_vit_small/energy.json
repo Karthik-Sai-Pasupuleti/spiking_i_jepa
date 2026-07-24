@@ -1,0 +1,11 @@
+{
+  "backbone": "ann_vit_small",
+  "is_snn": false,
+  "firing_rate": null,
+  "dense_macs_per_img": 4219600896.0,
+  "ac_synops_per_img": 0.0,
+  "mac_ops_per_img": 4219600896.0,
+  "energy_mJ_per_img": 19.410164121599998,
+  "dense_mac_energy_mJ_per_img": 19.410164121599998,
+  "timesteps": 1
+}

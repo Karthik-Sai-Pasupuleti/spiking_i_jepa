@@ -1,0 +1,12 @@
+{
+  "backbone": "ann_vit_small",
+  "which": "target_encoder",
+  "linear_top1": 0.7498089171974522,
+  "knn_top1": 0.5997452229299363,
+  "knn_k": 20,
+  "feat_dim": 384,
+  "n_train": 9469,
+  "n_val": 3925,
+  "epochs_done": 500,
+  "final_pretrain_loss": 0.12533514604580645
+}

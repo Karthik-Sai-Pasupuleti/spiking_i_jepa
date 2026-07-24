@@ -1,0 +1,26 @@
+{
+  "ann_vit_small": {
+    "backbone": "ann_vit_small",
+    "batch": 256,
+    "loss": 0.2700609266757965,
+    "img_per_s": 1233.1961874738931,
+    "peak_gb": 22.098552703857422,
+    "ms_per_iter": 207.590651512146
+  },
+  "sdt_v1_small": {
+    "backbone": "sdt_v1_small",
+    "batch": 96,
+    "loss": 0.4016810357570648,
+    "img_per_s": 344.17561339533034,
+    "peak_gb": 23.76188564300537,
+    "ms_per_iter": 278.9273738861084
+  },
+  "sdt_v2_small": {
+    "backbone": "sdt_v2_small",
+    "batch": 96,
+    "loss": 0.39607569575309753,
+    "img_per_s": 310.3584953347163,
+    "peak_gb": 26.512451648712158,
+    "ms_per_iter": 309.31971073150635
+  }
+}
